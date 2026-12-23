@@ -81,7 +81,10 @@ test "spawn_block returns an x position within the requested range" {
 
 ///|
 test "spawn_block is deterministic for a given seed" {
-  assert_eq(@mbt_dodge_kmp_guest.spawn_block(42, 0, 100), @mbt_dodge_kmp_guest.spawn_block(42, 0, 100))
+  assert_eq(
+    @mbt_dodge_kmp_guest.spawn_block(42, 0, 100),
+    @mbt_dodge_kmp_guest.spawn_block(42, 0, 100),
+  )
 }
 
 ///|
